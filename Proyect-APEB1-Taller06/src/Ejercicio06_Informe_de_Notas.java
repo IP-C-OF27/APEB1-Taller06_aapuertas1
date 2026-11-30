@@ -1,18 +1,16 @@
 /**
- * Ejercicio 07: Factura de compras: Una empresa de comercialización de 
- * computadoras realiza el proceso de venta haciendo un descuento por tipo de
- * cliente:
-Si es cliente tipo 1 hay un descuento del 10%
-Si es cliente tipo 2 hay un descuento del 20%
-En caso de que sea otro tipo de cliente, no hay descuento.
-Generar un proceso que permita ingresar 7 ventas: por cada venta preguntar los 
-* siguientes datos:
-Nombre del cliente
-Costo de la computadora (solo se vende una computadora por transacción)
-Tipo de cliente
-Presentar el siguiente informe:
-Cliente tipo 1, compra computadora con precio $100)" .
- * @author Ariel Puertas
+ * Ejercicio 06: Informe de notas: Generar un programa Java que permita ingresar
+ * 4 estudiantes; por cada uno de ellos ingresa el nombre del estudiante, el
+ * promedio de ciclo. Presentar el siguiente informe
+
+NOMBRE DEL ESTUDIANTE	PROMEDIO	ESTADO
+Estudiante 1	10	Aprobado
+Estudiante 2	6.9	Reprobado
+Estudiante 3	7	Aprobado
+Estudiante 4	5	Reprobado
+Atención : con base al valor del promedio, usted debe asignar en cada registro 
+* el ESTADO de: Aprobado o Reprobado . (Nota: se reprueba cuando la nota es 
+* menor a 7 pts.) * @author Ariel Puertas
  * @version 1.0
  */
 import java.util.Scanner;
